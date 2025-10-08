@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width,initial-scale=1" />
+<title>Tic‑Tac‑Toe — Unbeatable AI</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main class="container">
+<h1>Tic‑Tac‑Toe — Unbeatable AI</h1>
+
+<div class="controls" id="setup">
+<label>
+Choose:
+<select id="humanSelect">
+<option value="X">X</option>
+<option value="O">O</option>
+</select>
+</label>
+<label>
+Go first?
+<select id="firstSelect">
+<option value="Y">Yes</option>
+<option value="N">No</option>
+</select>
+</label>
+<button id="startBtn">Start Game</button>
+</div>
+
+<section id="game" class="hidden">
+<div id="message" class="message"></div>
+<div id="board" class="board" aria-label="Tic tac toe board"></div>
+<div class="actions">
+<button id="restartBtn">Play again</button>
+<button id="quitBtn">Quit</button>
+</div>
+</section>
+
+<footer class="attribution">Ported from Python — minimax + alpha‑beta</footer>
+</main>
+
+<script src="script.js"></script>
+</body>
+</html>
